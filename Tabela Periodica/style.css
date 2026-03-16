@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+    table{
+        width: 90%;
+        height: 100vh;
+        margin: auto;
+    }
+    td{
+        width: 5%;
+        height: 8vh;
+    }
+
+    .border{
+        border: solid;
+        text-align: center;
+    }
+
+    .gasesnobres{background-color: rgb(57, 135, 199);}
+    .naometais{background-color: rgb(95, 179, 102);} 
+    .alcalinos{background-color: rgb(221, 149, 98);}
+    .alcalinosterrosos{background-color: rgb(232, 235, 100);}
+    .lantanideos{background-color: rgb(117, 219, 211);}
+    .semimetal{background-color: rgb(31, 131, 109);}
+    .halogenios{background-color: rgb(74, 238, 250);}
+    .transicoes{background-color: rgb(238, 139, 180);}
+    .outrosmetais{background-color: rgb(200, 247, 255);}
+    .actinidios{background-color: rgb(255, 161, 227);}
+
+    .legenda{
+        margin-top: 20px;
+        text-align: center;
+    }
+    .item{
+        margin: 5px 0;
+        display: inline-block;
+    }
+
+    .cor{
+        display: inline-block;
+        width: 25px;
+        height: 25px;
+        margin-left: 10px;
+    }
+    .nome{
+        font-size: 30px;
+    }
